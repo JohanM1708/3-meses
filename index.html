@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felices 3 Meses </title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="musica" loop>
+        <source src="audio/musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- INICIO -->
+    <section id="inicio" class="pantalla">
+
+      <div class="contenido">
+
+    <img src="img/woody2.jpg" class="woody-lateral" alt="Woody">
+
+    <h1 class="titulo">
+        Hola, vaquero 
+    </h1>
+
+    <p class="subtitulo">
+        Hay algo que quiero decirte...
+    </p>
+
+    <button onclick="mostrarRecuerdos()">
+        Comenzar 
+    </button>
+
+</div>
+
+    </section>
+
+    <!-- RECUERDOS -->
+    <section id="recuerdos" class="pantalla oculto">
+
+        <div class="contenido">
+            <img src="img/woody.jpg"
+     alt="Woody"
+     class="woody-recuerdo">
+
+            <h2>Mi vaquero favorito</h2>
+
+            <div class="galeria">
+
+                <div class="tarjeta">
+                    <img src="img/foto-el.jpg" alt="Ángel">
+                    
+                </div>
+
+            </div>
+
+            <button onclick="mostrarCarta()">
+               Descubre el porque... 
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CARTA -->
+    <section id="carta" class="pantalla oculto fondo-romantico">
+
+        <div class="sobre">
+
+            <h2>Nuestro Tercer Mes Juntos</h2>
+
+            <div class="carta-texto">
+                <p>Hola, mi vida ❤️</p>
+
+<p>
+    Hoy cumplimos 3 meses juntos y quería regalarte algo diferente,
+    algo hecho por mí. Sabes que me gusta crear cosas, y quise que
+    este detalle tuviera un pedacito de mí en cada línea.
+</p>
+
+<p>
+    Han sido tres meses que, aunque puedan parecer poco tiempo,
+    han significado muchísimo para mí.
+</p>
+
+<p>
+    En este tiempo he podido conocerte más, descubrir cosas que admiro
+    de ti y crear recuerdos que guardo con mucho cariño.
+</p>
+
+<p>
+    Me encantan tus ojitos, tu forma de ser, la manera en que me tratas
+    y la tranquilidad que me haces sentir cuando estoy contigo.
+</p>
+
+<p>
+    Son pequeños detalles que quizá parecen simples,
+    pero que para mí hacen una gran diferencia.
+</p>
+
+<hr class="separador">
+
+<p>
+    También guardo con mucho cariño momentos como nuestra primera ida
+    a cine. Puede parecer un recuerdo sencillo, pero para mí fue uno
+    de esos momentos que se quedan en el corazón porque estaba
+    compartiéndolo contigo.
+</p>
+
+<p>
+    Han sido momentos simples, pero son precisamente esos momentos
+    los que más valor tienen para mí porque siempre estás tú.
+</p>
+
+<hr class="separador">
+
+<p>
+    Sé que durante estos meses también hemos tenido diferencias,
+    discusiones y momentos difíciles.
+</p>
+
+<p>
+    Incluso ocasiones en las que alguno de los dos ha sentido frustración
+    o ha pensado en rendirse.
+</p>
+
+<p>
+    Pero, ¿sabes algo?
+</p>
+
+<p>
+    Lejos de hacerme dudar, eso me ha enseñado que estamos aprendiendo
+    a conocernos de verdad.
+</p>
+
+<p>
+    Estamos descubriendo nuestras fortalezas, nuestros defectos,
+    nuestras diferencias y la manera de comprendernos mejor cada día.
+</p>
+
+<p>
+    Y aunque no siempre sea fácil, pienso que eso significa que estamos
+    construyendo algo real.
+</p>
+
+<hr class="separador">
+
+<p>
+    Para mí, cada dificultad que hemos superado ha sido una oportunidad
+    para aprender algo nuevo de ti y también de mí.
+</p>
+
+<p>
+    Y de alguna forma, eso me hace sentir que vamos por un buen camino,
+    porque seguimos aquí, eligiéndonos y esforzándonos por entendernos.
+</p>
+
+<p>
+    Han sido solo tres meses, pero en este tiempo me has regalado
+    sonrisas, conversaciones, compañía y recuerdos que significan
+    muchísimo para mí.
+</p>
+
+<hr class="separador">
+
+<p>
+    Gracias por ser tú.<br>
+    Gracias por cada mensaje.<br>
+    Gracias por cada momento compartido.
+</p>
+
+<p>
+    Y aunque todavía nos quedan muchísimas cosas por vivir,
+    quería decirte cuánto te amo y cuánto valoro todo lo que hemos
+    construido hasta ahora.
+</p>
+
+<p>
+    Espero que sigamos creando recuerdos, aprendiendo juntos y
+    escribiendo muchos más capítulos de esta historia.
+</p>
+
+<p>
+    Felices 3 meses, mi amor hermoso ❤️
+</p>
+
+<p>
+    Con cariño,<br>
+    Tu amorcito ❤️
+</p>
+
+
+           
+
+            <button onclick="mostrarFinal()">
+                Al infinito y más allá 
+            </button>
+
+        </div>
+
+    </section>
+
+   
+<section id="final" class="pantalla oculto fondo-romantico">
+
+    <div class="contenido">
+
+        <h1> Felices 3 Meses </h1>
+
+        <p>
+            Gracias por ser mi compañero favorito.
+        </p>
+
+        <p>
+            Gracias por estos tres meses llenos de aventuras,
+            risas y momentos inolvidables.
+        </p>
+
+        <div class="contador-amor">
+
+            <div class="tiempo">
+                <span id="dias">0</span>
+                <small>Días juntos</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="horas">0</span>
+                <small>Horas compartidas</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="minutos">0</span>
+                <small>Minutos de amor</small>
+            </div>
+
+        </div>
+
+        <p class="mensaje-final">
+            
+            Esto apenas comienza 
+        </p>
+
+       <button onclick="mostrarTeAmo()">
+    Sigamos creando recuerdos juntos...
+</button>
+
+<div id="teAmoFinal" class="oculto">
+    <h1 class="te-amo">
+        TE AMO 
+    </h1>
+
+    <p class="te-amo-texto">
+        Gracias por estos primeros 3 meses.
+        Y por todos los que vienen mi vida.
+    </p>
+</div>
+
+    </div>
+
+</section>
+    
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
